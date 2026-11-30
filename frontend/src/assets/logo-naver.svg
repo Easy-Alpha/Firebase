@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="38" height="38" fill="none" viewBox="-4 -4 38 38" id="ico_logo" x="38"
+     xmlns="http://www.w3.org/2000/svg">
+    <path fill-rule="evenodd" clip-rule="evenodd"
+          d="M18.976 26.55L10.91 14.258V26.55H2.5V2.8h8.528l8.065 12.292V2.801H27.5v23.75h-8.524z"
+          fill="url(#epaint0_linear_1711_8357)"/>
+    <path fill-rule="evenodd" clip-rule="evenodd"
+          d="M18.976 26.55L10.91 14.258V26.55H2.5V2.8h8.528l8.065 12.292V2.801H27.5v23.75h-8.524z" fill="white"/>
+    <defs>
+        <linearGradient id="epaint0_linear_1711_8357" x1="2.5" y1="2.801" x2="37.82" y2="45"
+                        gradientUnits="userSpaceOnUse">
+<!--            <stop stop-color="#03CF5D"/>-->
+<!--            <stop offset="1" stop-color="#03C75A"/>-->
+        </linearGradient>
+    </defs>
+</svg>
